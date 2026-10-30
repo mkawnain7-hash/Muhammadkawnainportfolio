@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Kawnexa Digital profile call to action card">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9d653"/>
+      <stop offset="100%" stop-color="#dba408"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="#d9ccb0"/>
+  <rect width="1200" height="760" fill="url(#g1)" opacity="0.28"/>
+
+  <g transform="translate(70,72)">
+    <rect width="1060" height="616" rx="20" fill="#091118" stroke="#202b37" stroke-width="8"/>
+    <rect x="20" y="20" width="1020" height="576" rx="12" fill="#0d1720"/>
+
+    <g transform="translate(30,40)">
+      <rect width="480" height="520" rx="12" fill="#111d2a"/>
+      <rect x="20" y="20" width="120" height="52" rx="12" fill="#1d2b38"/>
+      <rect x="160" y="24" width="200" height="18" rx="9" fill="#edf4fa"/>
+      <rect x="20" y="94" width="440" height="130" rx="14" fill="#f4d450"/>
+      <text x="42" y="160" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="900">Kawnexa</text>
+      <text x="42" y="188" fill="#101010" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="900">Digital</text>
+      <rect x="20" y="240" width="440" height="122" rx="12" fill="#1a2734"/>
+      <rect x="38" y="254" width="92" height="18" rx="9" fill="#f0f5f9"/>
+      <rect x="38" y="286" width="146" height="12" rx="6" fill="#a5b3bf"/>
+      <rect x="340" y="262" width="84" height="44" rx="12" fill="#f6d85c"/>
+      <text x="358" y="291" fill="#0d0d0d" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800">Add</text>
+      <rect x="20" y="382" width="210" height="100" rx="12" fill="#111d2a"/>
+      <rect x="250" y="382" width="210" height="100" rx="12" fill="#111d2a"/>
+      <rect x="40" y="404" width="30" height="30" rx="9" fill="#f6d85c"/>
+      <rect x="270" y="404" width="30" height="30" rx="9" fill="#f6d85c"/>
+      <rect x="80" y="410" width="92" height="10" rx="5" fill="#eff5fa"/>
+      <rect x="310" y="410" width="92" height="10" rx="5" fill="#eff5fa"/>
+      <rect x="80" y="428" width="70" height="8" rx="4" fill="#a5b3bf"/>
+      <rect x="310" y="428" width="70" height="8" rx="4" fill="#a5b3bf"/>
+    </g>
+
+    <g transform="translate(540,40)">
+      <rect width="490" height="520" rx="12" fill="#131f2b"/>
+      <rect x="0" y="0" width="490" height="520" rx="12" fill="#141f2c"/>
+      <rect x="30" y="30" width="180" height="52" rx="12" fill="#1d2b38"/>
+      <text x="318" y="56" fill="#f5f9fd" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="800">Map</text>
+
+      <rect x="30" y="110" width="430" height="200" rx="18" fill="#1a2734"/>
+      <path d="M60 230 L120 160 L160 190 L216 132 L286 208 L390 144 L420 190 L420 278 L60 278 Z" fill="#24405d" opacity="0.75"/>
+      <path d="M90 236 L160 176 L250 260 L330 170 L384 210" stroke="#f6d85c" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="182" cy="230" r="14" fill="#f6d85c"/>
+      <circle cx="300" cy="196" r="12" fill="#f6d85c"/>
+
+      <rect x="30" y="340" width="430" height="126" rx="12" fill="#f3d452"/>
+      <text x="54" y="387" fill="#0d0d0d" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="900">Add photos</text>
+      <text x="54" y="420" fill="#0d0d0d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700">of your business</text>
+      <rect x="312" y="372" width="118" height="42" rx="12" fill="#111d2a"/>
+      <text x="356" y="400" fill="#f4f6fa" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="middle">Add</text>
+    </g>
+  </g>
+</svg>
