@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mkawnain7-hash.github.io/Muhammadkawnainportfolio/sitemap.xml
